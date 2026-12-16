@@ -1,8 +1,11 @@
+---
+status: planning
+status_updated: 2026-12-16
+---
 # Spec Requirements Document
 
 > Spec: Extension Background Auto-sync
 > Created: 2026-07-14
-> Status: Planning
 
 ## Overview
 

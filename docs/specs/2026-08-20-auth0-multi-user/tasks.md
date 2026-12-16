@@ -1,7 +1,6 @@
 # Tasks: Auth0 Multi-User
 
 > Spec: @docs/specs/2026-08-20-auth0-multi-user/spec.md
-> Status: Completed (code + tests); deployment verification outstanding
 
 - [x] **1. Authentication scheme and pipeline**
   - [x] 1.1 Add `Microsoft.AspNetCore.Authentication.JwtBearer` 10.0.9

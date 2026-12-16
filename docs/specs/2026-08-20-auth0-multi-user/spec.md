@@ -1,8 +1,12 @@
+---
+status: done
+status_note: "code + tests; deployment verification outstanding"
+status_updated: 2026-12-16
+---
 # Spec Requirements Document
 
 > Spec: Auth0 Multi-User
 > Created: 2026-08-20
-> Status: Completed
 > Completed: 2026-08-20
 
 ## Overview

@@ -1,8 +1,11 @@
+---
+status: done
+status_updated: 2026-12-16
+---
 # Spec Requirements Document
 
 > Spec: NAS Deploy Pipeline
 > Created: 2026-07-15
-> Status: Completed
 > Completed: 2026-07-15
 
 ## Overview

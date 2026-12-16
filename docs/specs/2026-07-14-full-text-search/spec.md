@@ -1,8 +1,11 @@
+---
+status: done
+status_updated: 2026-12-16
+---
 # Spec Requirements Document
 
 > Spec: Full-text Search & Discovery
 > Created: 2026-07-14
-> Status: Completed
 > Completed: 2026-07-14
 
 ## Overview
